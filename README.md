@@ -1,1 +1,1 @@
-# vue-templete
+# vue-template
